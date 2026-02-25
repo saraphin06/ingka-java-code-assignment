@@ -1,31 +1,18 @@
-# Eclipse
-.project
-.classpath
-.settings/
-bin/
+# Compiled class files
+*.class
 
-# IntelliJ
-.idea
-*.ipr
-*.iml
-*.iws
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
 
-# NetBeans
-nb-configuration.xml
-
-# Visual Studio Code
-.vscode
-
-# OSX
-.DS_Store
-
-# Vim
-*.swp
-*.swo
-
-# patch
-*.orig
-*.rej
+# Log files
+*.log
+hs_err_pid*
+replay_pid*
 
 # Maven
 target/
@@ -33,3 +20,58 @@ pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup
 release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+.flattened-pom.xml
+
+# Gradle
+.gradle/
+build/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# IntelliJ
+.idea/
+*.ipr
+*.iml
+*.iws
+out/
+
+# NetBeans
+nb-configuration.xml
+nbproject/
+
+# Visual Studio Code
+.vscode/
+
+# OSX
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Vim
+*.swp
+*.swo
+
+# Patch
+*.orig
+*.rej
+
+# Environment / secrets
+.env
+*.env.local
+
+# JaCoCo
+*.exec
